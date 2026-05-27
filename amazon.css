@@ -1,0 +1,395 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+}
+.navbar{
+    height: 100px;
+    background-color: #1A73E8;
+     display: flex;
+     flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    font-style: bold;
+    border-radius: transparent;
+     
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    background-image: url("logo.png");
+    background-size: cover;
+     
+}
+.location{
+      color : #FFFFFF;
+}
+.search{
+    align-items: center;
+     background-color: #1A73E8;
+     color: white
+}
+button{
+    background-color: #EAF4FB;
+    border: 2px solid white ;
+    border-radius: 15%;
+    height:30px;
+    width: 50px;
+    font-size: 15px;
+}
+input{
+    background-size: 30px;
+    border: 2px solid white ;
+    border-radius: 5%;
+    background-color:  		#F0F0F0;
+    width: 300px;       
+    height: 40px; 
+    font-size: 25px;
+    
+}
+select{
+    height:30px;
+    width: 50px;
+    font-size: 15px;
+}
+.navbutton{
+    list-style-type: none;
+    display: flex;
+    gap:50px;
+    font-size: 18px;
+    color: white; 
+    cursor: pointer;  
+}
+ 
+.hoverbox{
+    border: 2px solid transparent;
+}
+.hoverbox:hover{
+    border: 2px solid #4D90FE;
+}
+.pannel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    cursor: pointer;  
+}
+
+.tags {
+     display: flex;
+     gap: 50px;
+     
+     color: white;
+}
+
+/*hero section*/
+.herosection{
+    height:500px;
+    background-image: url("hhh.jpg");
+    background-size: cover;
+   
+}
+
+/*shop section*/
+.shopsection{
+    display: flex;
+    gap: 80px;
+    align-items: space-between;
+    background-color: #4D90FE;
+    color: #202124;
+    text-align: center;
+    cursor: pointer;  
+}
+
+.box{
+    border:2px solid white;
+    border-radius: 5%;
+     height: 390px;
+     width: 420px;
+      
+}
+
+
+.box0{
+    height:140px;
+    width:200px;
+    background-image: url("dev.png");
+    border-radius: 10%;
+    gap: 40px;
+    margin: auto;
+}
+.box00{
+    height:140px;
+    width:200px;
+    border-radius: 10%;
+    background-image: url("hhh2.jpg");
+     margin: auto;
+}
+.clean{
+    text-align: center;
+    color: #FF6D00;
+    text-decoration: underline;
+} 
+ 
+
+ .box2{
+   background-image: url("ggg.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 10%;
+   height:300px;
+    width:280px;
+    gap: 40px;
+    margin: auto;                  
+  
+ }
+
+ .box3{
+    background-image: url("dad.jpg");
+    background-size: cover;
+    border-radius: 10%;
+    height:300px;
+    width:280px; 
+     gap: 40px;
+    margin: auto; 
+ }
+ 
+  .box4{
+    background-image: url("game.jpg");
+    border-radius: 10%;
+    height:300px;
+    width:280px;
+    gap: 40px;
+    margin: auto;
+  }
+
+/*shop section2 */
+
+  .shopsection2{
+    display: flex;
+    gap:20px;
+    position: relative;
+    top:20px;
+    background-color:#4D90FE;
+cursor: pointer;  
+}
+ 
+
+
+
+.border{
+    border: 2px solid white;
+    border-radius: 10%;
+    height: 366.6px;
+    width:420px;
+ 
+  }
+
+  .center{
+    text-align: center;
+    color: white;
+  }
+
+  .image1{
+    background-image: url("jeans.jpg");
+    background-size: cover;
+    height:150px;
+    width: 170px;
+    border-radius: 10%;
+    position: relative;
+    left:5px;
+  }
+
+  .image2{
+    background-image: url("jeans2.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10% ;
+    position: relative;
+    right:5px;
+    
+  }
+  .image3{
+    background-image: url("ladies.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+  }
+  .image4{
+    background-image: url("shoes.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+  }
+  .image-container { 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  justify-items: center;
+  }
+    
+/*box2*/
+
+.image5{
+    background-image: url("kitchen1.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image6{
+     background-image: url("kitchen2.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+}
+.image7{
+     background-image: url("kitchen3.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image8{
+    background-image: url("kitchen4.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+}
+
+/*box3*/
+.image9{
+    background-image: url("fashion1.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image10{
+    background-image: url("fashion2.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+}
+.image11{
+    background-image: url("fashion3.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image12{
+    background-image: url("fashion4.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+}   
+
+/*box4*/
+
+.image13{
+    background-image: url("bag1.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image14{
+    background-image: url("bag2.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right: 5px;
+}
+.image15{
+    background-image: url("bag3.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    left:5px;
+}
+.image16{
+    background-image: url("bag4.jpg");
+    background-size: cover;
+     height:150px;
+    width: 170px;
+    border-radius: 10%;
+     position: relative;
+    right:5px;
+}
+
+
+
+/* Footer Section*/
+.footer{
+    height: 40px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}                                                              
+.fp{
+    color: #E0E0E0;
+      text-align: center;
+}
+
+ .mainfooter {
+  background-color: #1C1C1C;
+  color: #E0E0E0;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 40px 0;
+  flex-wrap: wrap; /* for responsiveness */
+}
+
+
+.footer-column h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+ border-bottom: 1px solid #E0E0E0;
+}
+
+.footer-column p {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.footer-column p:hover {
+  text-decoration: underline;
+  color: #90CAF9;
+}

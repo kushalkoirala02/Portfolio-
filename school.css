@@ -1,0 +1,382 @@
+
+/*topbar with div*/
+
+#topbar{
+    height: 40px;
+    width: 100%;
+    background-color: #072a50;
+     display: flex;
+     align-items: center;
+     color: #e2e2e2;
+    
+}
+
+/*paragraph of top bar*/
+
+ p{
+     padding-left: 160px;
+     
+     color:white;
+    font-size : 14px;
+         font-family: "Open Sans", sans-serif;
+ }
+
+ /*topbar icon hover*/
+
+ #topbaricon{
+    padding-left: 780px;
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    gap: 15px;
+ }
+
+ /*topbar icon hover effect*/
+
+ #topbaricon :hover{
+     transform: scale(1.7);
+ }
+
+
+
+/* Second topbar Started */
+
+ #secondtopbar{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items:  center;
+ }
+
+ /* Logo of second topbar */
+
+ #logo{
+      padding-left: 100px;
+      
+      padding-top: 30px;
+      font-size: 30px;
+ }
+  /* Text of second topbar */
+ #text{
+      font-family: "Roboto", sans-serif;
+      padding-left: 30px;
+      padding-top: 30px;
+ }
+
+ /* text color of second topbar*/
+
+ #textcolor{
+    color: red;
+ }
+ 
+ /* Phone of second topbar */
+ 
+ #phone{
+ display: flex;
+ align-items: center;
+ padding-left: 150px;
+ display: flex;
+ gap: 25px;
+ padding-top: 40px;
+ }
+
+ /* Phone icon of second topbar */
+
+ #icon2{
+          font-size: 25px;    
+ }
+ 
+ /* Phone texts of second topbar */
+
+ #phone1{
+    font-size: 20px;
+    color: grey;
+    
+ }
+ #number{
+     color: #072a50;
+ }
+ #number1{
+    color: #072a50;
+ }
+
+ /* Email section of second topbar */
+
+ #email{
+    display: flex;
+ align-items: center;
+ gap: 25px;
+ padding-left: 50px;
+ 
+ }
+
+/* Email icon of second topbar */
+
+ #icon3{
+     font-size: 25px;    
+ 
+ }
+ 
+/* Email texts of second topbar */
+
+ #mail1{
+    font-size: 20px;
+    color: grey;
+ }
+ #mail{
+     color: #072a50;
+ }
+
+  
+/*  Third topbar Started*/
+#thirdtopbar{
+    height: 60px;
+    width: 100%;
+    background-color: #e2e2e2;
+    
+} 
+
+/*  Third topbar list management*/
+
+ul{
+    display: flex;
+      justify-content: center;   /* centers horizontally */
+    align-items: center;       /* centers vertically */
+    height: 8vh;
+    list-style: none; /* removes bullets */
+   gap: 90px;
+    margin-right: 30px;
+    cursor: pointer;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+     color:#222222;
+    
+     
+}
+
+ #elements :hover{
+                text-decoration: underline;
+                text-underline-offset: 5px;
+              transform: scale(1.1);
+              
+                
+     
+ }
+ #applynow{
+    color: blue;
+
+ }
+
+
+ /*Image animation now started*/
+
+ 
+ 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+.slider {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  background-size: cover;
+  background-position: center;
+  animation: fade 15s infinite;
+}
+
+.slide1 {
+   
+   background-image: url('https://www.shikshadeep.edu.np/images/slider/9c8e2da91d03c48721b31416a94bf37b.jpeg');
+  animation-delay: 0s;
+}
+.slide2 {
+  background-image: url('https://www.shikshadeep.edu.np/images/gallery_page/gallery/9573e2dfb7e0e5c21439d4ea501f9466.jpg');
+  animation-delay: 5s;
+}
+.slide3 {
+ background-image: url('https://www.shikshadeep.edu.np/images/slider/1582e125eeb24a2c8567d7378fc2f78d.jpeg');
+  animation-delay: 10s;
+}
+ 
+@keyframes fade {
+  0%   { opacity: 0; }
+  5%   { opacity: 1; }
+  30%  { opacity: 1; }
+  35%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+
+/*New started*/
+
+#why{
+height: 600px;
+width: 100%;
+background-color: white;
+  text-align: center;
+     
+}
+h1{
+    margin-top: 40px;
+    
+     color: #222222;;
+}
+#p1{
+   color:  #444444;
+   margin-top: 50px;
+   padding-right: 100px;
+   font-size: 13px;
+  
+    
+}
+#button{
+ margin-top:  40px;
+ background-color: blue;
+ color: white;
+ border-radius: 5px;
+ border-color: blue;
+ font-size: 20px;
+ background-size: 30px;
+ text-decoration: underline;
+ cursor: pointer;
+}
+#button:hover{
+    transform: scale(1.1);
+}
+ 
+/*Box Started*/
+
+#boxcontainer{
+        display: flex;
+        gap: 200px;
+       
+}
+
+
+#box{
+    height: 350px;
+    width:300px;
+    background-color: #198754;
+    margin-left: 30px;
+    margin-top: 20px;
+       border-radius: 20%;
+}
+#box:hover{
+    transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+      background-color: #2c82c9;
+}
+
+#box1{
+    height: 350px;
+    width:300px;
+    background-color: #dc3545;
+    margin-left: 30px;
+    margin-top: 20px;
+      border-radius: 20%;
+}
+#box1:hover{
+    transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+      background-color: skyblue;
+}
+
+#box2{
+    height: 350px;
+    width:300px;
+    background-color: skyblue;;
+    margin-left: 30px;
+    margin-top: 20px;
+      border-radius: 20%;
+}
+#box2:hover{
+    transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+      background-color: greenyellow;
+}
+#boxing1{
+        height: 160px;
+        width: 60%;
+        border-radius: 50%;
+      margin-left: 17px;
+      margin-top: 20px;
+     
+}
+ 
+#scholarship{
+    font-size: 14px;
+     
+}
+
+#sp{
+    font-size: 13px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+#button1{
+    background-color: grey;
+    color: whitesmoke;
+    border-radius: 25%;
+    border-color: grey;
+    text-decoration: underline;
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+
+
+}
+
+#boxing2{
+    height: 140px;
+        width: 50%;
+        border-radius: 50%;
+        margin-top: 20px;
+       
+}
+
+#boxing3{
+   height: 150px;
+        width: 50%;
+        border-radius: 50%;
+        margin-top: 20px;
+}
+
+#footer{
+    height:300px ;
+    width: 100%;
+    background-color: #072a50;
+}
+
+ #size{
+     font-size: 20px;
+     margin-top: 20px;
+
+ }
+#contac{
+    color: whitesmoke;
+    margin-left: 600px;
+  
+}
+ 
+#list{
+    color: white;
+    margin-top: 20px;
+}
